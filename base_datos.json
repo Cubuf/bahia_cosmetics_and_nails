@@ -1,5 +1,82 @@
 [
     {
+        "nombre": "Máquina recargable",
+        "precio": 20,
+        "categoria": "3",
+        "imagen": "img/ACT 33/máquina recargable.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Lámpara profesional",
+        "precio": 25,
+        "categoria": "3",
+        "imagen": "img/ACT 33/lámpara profecional.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Lijas # 80/100/180",
+        "precio": 0.05,
+        "categoria": "3",
+        "imagen": "img/ACT 33/lijas .webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Esponja de maquillaje",
+        "precio": 0.8,
+        "categoria": "1",
+        "imagen": "img/ACT 33/Esponjas de maquillaje.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer dorados",
+        "precio": 0.15,
+        "categoria": "5",
+        "imagen": "img/ACT 33/Stiquer dorados.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer navideño",
+        "precio": 0.15,
+        "categoria": "5",
+        "imagen": "img/ACT 33/Stiquer navideños.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Fresas de metal",
+        "precio": 2,
+        "categoria": "3",
+        "imagen": "img/ACT 33/fresas de metal.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Fresas de cerámica",
+        "precio": 1,
+        "categoria": "3",
+        "imagen": "img/ACT 33/fresas de cerámica 2.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Set de manicura rusa",
+        "precio": 2.5,
+        "categoria": "3",
+        "imagen": "img/ACT 33/set de manicura.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Medias perlas doradas",
+        "precio": 1.2,
+        "categoria": "5",
+        "imagen": "img/ACT 33/medias perlas doradas.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Toallas antipelusas",
+        "precio": 1.3,
+        "categoria": "3",
+        "imagen": "img/ACT 33/toallas antipelusas.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Decoraciones variadas",
         "precio": 0.3,
         "categoria": "5",
