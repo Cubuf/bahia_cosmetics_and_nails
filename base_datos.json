@@ -1,5 +1,12 @@
 [
     {
+        "nombre": "Decoraciones variadas",
+        "precio": 0.3,
+        "categoria": "5",
+        "imagen": "img/ACT 33/Decoración variada.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Limas mana beauty 80/80",
         "precio": 0.35,
         "categoria": "3",
