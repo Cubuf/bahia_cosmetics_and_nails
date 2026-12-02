@@ -63,20 +63,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Medias perlas doradas",
-        "precio": 1.2,
-        "categoria": "5",
-        "imagen": "img/ACT 33/medias perlas doradas.webp",
-        "descripcion": ""
-    },
-    {
-        "nombre": "Toallas antipelusas",
-        "precio": 1.3,
-        "categoria": "3",
-        "imagen": "img/ACT 33/toallas antipelusas.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "Decoraciones variadas",
         "precio": 0.3,
         "categoria": "5",
