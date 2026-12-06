@@ -42,13 +42,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Fresas de metal",
-        "precio": 2,
-        "categoria": "3",
-        "imagen": "img/ACT 33/fresas de metal.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "Fresas de cerámica",
         "precio": 1,
         "categoria": "3",
