@@ -1,5 +1,40 @@
 [
     {
+        "nombre": "Limas 100/100 y 150/150",
+        "precio": 0.45,
+        "categoria": "3",
+        "imagen": "img/ACT 33/limas 100 y 150.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Builder gel May 20ml",
+        "precio": 2.6,
+        "categoria": "2",
+        "imagen": "img/ACT 33/builder gel.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "100 tips XXL coffen transparentes",
+        "precio": 2.1,
+        "categoria": "3",
+        "imagen": "img/ACT 33/uñas 100 tips .webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Goma y nivelador de altura 2 en 1",
+        "precio": 1.25,
+        "categoria": "3",
+        "imagen": "img/ACT 33/goma de piedras 2 en 1.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Pintura de gel favorbeauty",
+        "precio": 1.4,
+        "categoria": "2",
+        "imagen": "img/ACT 33/pintura d gel favorbeauty.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Máquina recargable",
         "precio": 20,
         "categoria": "3",
