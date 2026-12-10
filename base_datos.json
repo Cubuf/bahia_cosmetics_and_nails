@@ -615,18 +615,6 @@
         "imagen": "img/ACT 18/cepillo 0.80 3.webp"
     },
     {
-        "nombre": "Lima 100/120",
-        "precio": 0.45,
-        "categoria": "3",
-        "imagen": "img/ACT 18/lima 100-120 0.45.webp"
-    },
-    {
-        "nombre": "Lima 120/150",
-        "precio": 0.45,
-        "categoria": "3",
-        "imagen": "img/ACT 18/lima 120-150 0.45.webp"
-    },
-    {
         "nombre": "Pincel de relleno #6, 8, 10, 12",
         "precio": 0.75,
         "categoria": "4",
