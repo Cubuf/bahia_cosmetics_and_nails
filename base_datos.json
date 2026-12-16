@@ -231,13 +231,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Pigmento de cejas semipermanente marrón oscuro",
-        "precio": 2,
-        "categoria": "1",
-        "imagen": "img/ACT 7/pigmento de cejas semipermanente marron oscuro 1 2.00.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "Shampoo de pestañas",
         "precio": 3.5,
         "categoria": "1",
@@ -619,7 +612,7 @@
     },
     {
         "nombre": "Guillotinas",
-        "precio": 1.5,
+        "precio": 1.8,
         "categoria": "3",
         "imagen": "img/herramientas/guillotina.webp",
         "descripcion": ""
