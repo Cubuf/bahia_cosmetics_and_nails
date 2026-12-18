@@ -119,13 +119,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Zapatos #38",
-        "precio": 20,
-        "categoria": "7",
-        "imagen": "img/Act 31/zapatos 38.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "Polvo pink",
         "precio": 0.7,
         "categoria": "2",
@@ -799,47 +792,5 @@
         "precio": 3,
         "categoria": "7",
         "imagen": "img/ACT 13/Forro de iPhone 12 y 12 pro -3.00.webp"
-    },
-    {
-        "nombre": "Tenis #42 reducido sin estrenar",
-        "precio": "5000 cup",
-        "categoria": "7",
-        "imagen": "img/ACT 20/tenis 42 reducido sin estrenar 5000 6.webp"
-    },
-    {
-        "nombre": "Botas #38",
-        "precio": 35,
-        "categoria": "7",
-        "imagen": "img/ACT 21/botas 35 -38 usd.webp"
-    },
-    {
-        "nombre": "Colchon camero",
-        "precio": 50,
-        "categoria": "7",
-        "imagen": "img/ACT 21/colchon camero 50 usd.webp"
-    },
-    {
-        "nombre": "Lampara de techo",
-        "precio": 15,
-        "categoria": "7",
-        "imagen": "img/ACT 21/lampara de techo 15 usd.webp"
-    },
-    {
-        "nombre": "Parrilla",
-        "precio": 60,
-        "categoria": "7",
-        "imagen": "img/ACT 21/parrilla 60 usd.webp"
-    },
-    {
-        "nombre": "Tacones de mujer #37",
-        "precio": 12,
-        "categoria": "7",
-        "imagen": "img/ACT 21/tacones de mujer 12 usd -37.webp"
-    },
-    {
-        "nombre": "Tenis de mujer #38",
-        "precio": 55,
-        "categoria": "7",
-        "imagen": "img/ACT 21/tenis de mujer 55 -38 usd.webp"
     }
 ]
