@@ -738,13 +738,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Efecto papel de oro (grande)",
-        "precio": 0.7,
-        "categoria": "5",
-        "imagen": "img/efectos/papel de oro.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "Balines",
         "precio": 1,
         "categoria": "5",
