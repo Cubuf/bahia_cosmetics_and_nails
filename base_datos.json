@@ -1,5 +1,12 @@
 [
     {
+        "nombre": "Goma de tips",
+        "precio": 0.2,
+        "categoria": "3",
+        "imagen": "img/ACT 34/Goma de tips.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Limas 100/100 y 150/150",
         "precio": 0.45,
         "categoria": "3",
