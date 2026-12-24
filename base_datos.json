@@ -14,13 +14,6 @@
         "descripcion": ""
     },
     {
-        "nombre": "Builder gel May 20ml",
-        "precio": 2.6,
-        "categoria": "2",
-        "imagen": "img/ACT 33/builder gel.webp",
-        "descripcion": ""
-    },
-    {
         "nombre": "100 tips XXL coffen transparentes",
         "precio": 2.1,
         "categoria": "3",
@@ -95,13 +88,6 @@
         "precio": 2.5,
         "categoria": "3",
         "imagen": "img/ACT 33/set de manicura.webp",
-        "descripcion": ""
-    },
-    {
-        "nombre": "Decoraciones variadas",
-        "precio": 0.3,
-        "categoria": "5",
-        "imagen": "img/ACT 33/Decoración variada.webp",
         "descripcion": ""
     },
     {
