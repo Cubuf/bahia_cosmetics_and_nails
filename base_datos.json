@@ -16,7 +16,7 @@
     {
         "nombre": "Stiquer",
         "precio": 0.3,
-        "categoria": "3",
+        "categoria": "5",
         "imagen": "img/Act 35/stiquer 4.webp",
         "descripcion": ""
     },
@@ -608,13 +608,6 @@
         "precio": 0.6,
         "categoria": "3",
         "imagen": "img/herramientas/godette.webp",
-        "descripcion": ""
-    },
-    {
-        "nombre": "Imán",
-        "precio": 1.25,
-        "categoria": "3",
-        "imagen": "img/ACT 7/iman 3 1.25.webp",
         "descripcion": ""
     },
     {
