@@ -1,5 +1,68 @@
 [
     {
+        "nombre": "Base Ruber miss cherry 15ml",
+        "precio": 3,
+        "categoria": "2",
+        "imagen": "img/Productos para unas/base ruber cristal.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer",
+        "precio": 0.3,
+        "categoria": "5",
+        "imagen": "img/Act 35/stiquer 5.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer",
+        "precio": 0.3,
+        "categoria": "3",
+        "imagen": "img/Act 35/stiquer 4.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer",
+        "precio": 0.3,
+        "categoria": "5",
+        "imagen": "img/Act 35/stiquer 3.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer",
+        "precio": 0.25,
+        "categoria": "5",
+        "imagen": "img/Act 35/stiquer 2.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Stiquer",
+        "precio": 0.3,
+        "categoria": "5",
+        "imagen": "img/Act 35/stiquer 1.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Flores de encapsular",
+        "precio": 0.6,
+        "categoria": "5",
+        "imagen": "img/Act 35/flores de encapsular.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Caja de uñas con goma listas para usar",
+        "precio": 1.6,
+        "categoria": "3",
+        "imagen": "img/Act 35/cajas de uñas con goma listas.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Dos juegos de uñas listas para pegar",
+        "precio": 1.5,
+        "categoria": "3",
+        "imagen": "img/Act 35/dos juegos de uñas.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Goma de tips",
         "precio": 0.2,
         "categoria": "3",
