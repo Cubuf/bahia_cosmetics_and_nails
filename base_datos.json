@@ -1,5 +1,26 @@
 [
     {
+        "nombre": "Toallas antipelusas por bloque",
+        "precio": 0.3,
+        "categoria": "3",
+        "imagen": "img/Act 35/toallas antipelusas.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Toallas antipelusas",
+        "precio": 2.3,
+        "categoria": "3",
+        "imagen": "img/Act 35/toallas antipelusas.webp",
+        "descripcion": ""
+    },
+    {
+        "nombre": "Builder gel May 20 ml",
+        "precio": 2.6,
+        "categoria": "2",
+        "imagen": "img/Act 35/builder gel.webp",
+        "descripcion": ""
+    },
+    {
         "nombre": "Base Ruber miss cherry 15ml",
         "precio": 3,
         "categoria": "2",
