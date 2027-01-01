@@ -43,23 +43,9 @@
     },
     {
         "nombre": "Stiquer",
-        "precio": 0.3,
-        "categoria": "5",
-        "imagen": "img/Act 35/stiquer 3.webp",
-        "descripcion": ""
-    },
-    {
-        "nombre": "Stiquer",
         "precio": 0.25,
         "categoria": "5",
         "imagen": "img/Act 35/stiquer 2.webp",
-        "descripcion": ""
-    },
-    {
-        "nombre": "Stiquer",
-        "precio": 0.3,
-        "categoria": "5",
-        "imagen": "img/Act 35/stiquer 1.webp",
         "descripcion": ""
     },
     {
